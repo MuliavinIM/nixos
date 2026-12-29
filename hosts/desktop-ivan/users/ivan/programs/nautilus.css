@@ -1,0 +1,68 @@
+@import url("pywal-nautilus.css");
+
+window.nautilus-window,
+window.nautilus-window.background {
+  color: @pywal_fg;
+  background-color: alpha(@pywal_bg, 0.60);
+  font-family: "JetBrains Mono";
+}
+
+/* Kitty has one translucent background; every child draws on top of it. */
+window.nautilus-window *,
+.nautilus-window .background,
+.nautilus-window .view,
+.nautilus-window .view:backdrop,
+.nautilus-window .nautilus-grid-view,
+.nautilus-window .nautilus-list-view,
+.nautilus-window .nautilus-network-view,
+.nautilus-window scrolledwindow,
+.nautilus-window viewport,
+.nautilus-window list,
+.nautilus-window listview,
+.nautilus-window columnview,
+.nautilus-window gridview,
+.nautilus-window overlay-split-view,
+.nautilus-window overlay-split-view > widget.sidebar-pane,
+.nautilus-window overlay-split-view > widget.sidebar-pane toolbarview,
+.nautilus-window overlay-split-view > widget.sidebar-pane placesview {
+  background-color: transparent;
+  background-image: none;
+}
+
+.nautilus-window headerbar,
+.nautilus-window headerbar:backdrop,
+.nautilus-window .titlebar,
+.nautilus-window toolbarview > .top-bar,
+.nautilus-window toolbarview > .top-bar > windowhandle {
+  color: @pywal_fg;
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+}
+
+.nautilus-window button,
+.nautilus-window menubutton > button {
+  color: @pywal_fg;
+  background-color: transparent;
+}
+
+.nautilus-window button:hover,
+.nautilus-window menubutton > button:hover,
+.nautilus-window row:hover {
+  background-color: alpha(@pywal_fg, 0.10);
+}
+
+.nautilus-window row:selected,
+.nautilus-window gridview > child:selected,
+.nautilus-window listview > row:selected {
+  color: @pywal_bg;
+  background-color: alpha(@pywal_accent, 0.85);
+}
+
+.nautilus-window popover > contents,
+.nautilus-window popover.menu > contents,
+.nautilus-window popover.context-menu > contents {
+  color: @pywal_fg;
+  background-color: alpha(@pywal_bg, 0.90);
+  box-shadow: none;
+}

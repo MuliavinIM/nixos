@@ -1,0 +1,29 @@
+{ config, ... }:
+
+{
+  services.mako = {
+    enable = true;
+
+    settings = {
+      include = "${config.xdg.cacheHome}/wal/colors-mako";
+      font = "JetBrainsMono Nerd Font 10";
+      anchor = "top-right";
+      border-size = 1;
+      border-radius = 16;
+      width = 250;
+      max-visible = 3;
+      margin = 8;
+      padding = "10,14";
+      layer = "overlay";
+      markup = false;
+      default-timeout = 12000;
+      on-button-left = "dismiss";
+      on-button-right = "dismiss";
+
+      "summary~=\"([Bb]attery.*(full|charged))|((full|charged).*[Bb]attery)|([Cc]harged.*100%)|(100%.*[Cc]harged)\"" =
+        {
+          invisible = true;
+        };
+    };
+  };
+}

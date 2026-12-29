@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/Flowseal/zapret-discord-youtube",
+  "revision": "6cec828910d0809863205702182a3557d9d0e8c3",
+  "strategies": [
+    "general (ALT13).bat",
+    "general (FAKE TLS AUTO ALT3).bat"
+  ],
+  "gameFilter": false,
+  "ipset": "Unmodified upstream default (documentation address only); no broad IP list enabled."
+}

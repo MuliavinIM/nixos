@@ -1,0 +1,127 @@
+@import url("pywal-glass.css");
+
+:root {
+  --glass-background: var(--pywal-glass-background, rgba(40, 44, 51, 0.60));
+  color-scheme: dark !important;
+  --toolbox-color-scheme: dark !important;
+  --toolbar-color-scheme: dark !important;
+  --tab-selected-color-scheme: dark !important;
+  --toolbox-text-color: #FBFBFE !important;
+  --toolbar-text-color: #FBFBFE !important;
+  --lwt-text-color: #FBFBFE !important;
+  --toolbar-color: #FBFBFE !important;
+  --toolbarbutton-icon-fill: #FBFBFE !important;
+  --tab-selected-textcolor: #FFFFFF !important;
+  --tab-textcolor: #FBFBFE !important;
+  --toolbar-field-color: #FBFBFE !important;
+  --toolbar-field-focus-color: #FBFBFE !important;
+  --toolbar-field-focus-background-color: #1C1B22 !important;
+  --urlbarView-highlight-background: #53506D !important;
+  --urlbarView-highlight-color: #FFFFFF !important;
+}
+
+/* Светлый текст и значки на тёмной стеклянной панели при любой теме. */
+#navigator-toolbox,
+#navigator-toolbox :is(toolbar, toolbarbutton, label, image, input),
+#navigator-toolbox toolbar,
+.tab-label,
+.tab-text,
+.tab-icon-image,
+#navigator-toolbox toolbarbutton,
+.titlebar-button,
+#urlbar,
+#urlbar-input,
+#searchbar,
+.searchbar-textbox {
+  color: #FBFBFE !important;
+  fill: currentColor !important;
+}
+
+#navigator-toolbox,
+#TabsToolbar,
+#nav-bar,
+#urlbar {
+  color-scheme: dark !important;
+}
+
+#urlbar-input,
+.tab-label {
+  -webkit-text-fill-color: #FBFBFE !important;
+}
+
+#urlbar-input::placeholder,
+.searchbar-textbox::placeholder {
+  color: #CFCFD8 !important;
+  opacity: 1 !important;
+}
+
+:root,
+toolbar,
+toolbarbutton,
+tab,
+#urlbar,
+#searchbar,
+panel,
+menu,
+menuitem {
+  font-family: "JetBrains Mono" !important;
+}
+
+/* Подложка как у Kitty: 60%, текст и кнопки остаются непрозрачными. */
+:root,
+body,
+#navigator-toolbox,
+#titlebar,
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar,
+#toolbar-menubar {
+  appearance: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+#main-window {
+  appearance: none !important;
+  background: var(--glass-background) !important;
+  background-color: var(--glass-background) !important;
+  background-image: none !important;
+}
+
+#navigator-toolbox {
+  border: none !important;
+}
+
+/*
+ * Вкладки тоже не рисуют собственную подложку.
+ */
+#tabbrowser-tabs,
+.tabbrowser-tab,
+.tab-stack,
+.tab-background,
+.tabbrowser-tab[selected] .tab-background,
+.tabbrowser-tab:hover .tab-background {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+/*
+ * Address bar: контейнер прозрачный.
+ */
+#urlbar,
+#urlbar-background,
+#searchbar {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+/* Выпадающий список адресов должен иметь читаемую сплошную подложку. */
+#urlbar[breakout][breakout-extend] > #urlbar-background {
+  background: #1C1B22 !important;
+}

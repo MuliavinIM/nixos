@@ -1,0 +1,72 @@
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 13px;
+  min-height: 0;
+  border: none;
+}
+
+window#waybar {
+  background: transparent;
+  color: @foreground;
+}
+
+.modules-center {
+  background: alpha(mix(@background, #171a20, 0.45), 0.78);
+  border: 1px solid alpha(@foreground, 0.27);
+  border-radius: 23px;
+  padding: 6px 7px;
+}
+
+#workspaces, #mpris, #clock, #pulseaudio, #memory, #tray {
+  background: alpha(@foreground, 0.13);
+  border: 1px solid alpha(@foreground, 0.17);
+  border-radius: 99px;
+  margin: 0 3px;
+  padding: 0 10px;
+}
+
+#workspaces {
+  padding: 0 6px;
+}
+
+#workspaces button {
+  min-width: 12px;
+  padding: 0 4px;
+  border-radius: 99px;
+  background: transparent;
+  color: alpha(@foreground, 0.5);
+  font-size: 12px;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+#workspaces button.active {
+  color: mix(@color5, @foreground, 0.52);
+  background: alpha(@foreground, 0.11);
+}
+
+#workspaces button.urgent {
+  color: @color1;
+}
+
+#mpris {
+  min-width: 17px;
+  padding: 0 8px;
+  color: alpha(@foreground, 0.82);
+}
+
+#mpris.playing {
+  background: alpha(mix(@color5, @foreground, 0.52), 0.26);
+  color: @foreground;
+}
+
+#workspaces button:hover, #mpris:hover, #clock:hover,
+#pulseaudio:hover, #memory:hover {
+  background: alpha(@foreground, 0.20);
+  box-shadow: none;
+  text-shadow: none;
+}
+
+#tray {
+  padding: 0 8px;
+}

@@ -1,0 +1,15 @@
+/*
+ * Только встроенные пустые страницы Firefox.
+ * Обычные сайты не трогаем.
+ */
+@-moz-document url("about:blank"),
+               url("about:newtab"),
+               url("about:home") {
+  :root,
+  html,
+  body {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+  }
+}
